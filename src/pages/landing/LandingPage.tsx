@@ -55,7 +55,6 @@ export default function LandingPage() {
       <main ref={container} className="pointer-events-none relative z-10">
         <SectionFrame index={0}>
           <h1 className="text-5xl leading-[1.05] font-semibold md:text-6xl">Your next opportunity starts here.</h1>
-          <p lang="ja" className="mt-3 font-jp text-lg text-accent/80">次のチャンスは、ここから。</p>
           <p className="mt-5 max-w-md text-lg text-muted">One place to discover, manage and track every internship opportunity.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button size="lg" onClick={() => scrollToSection(1, reduced)}>Explore Career City</Button>
